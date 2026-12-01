@@ -153,7 +153,7 @@ for (const button of categoryButtons) {
   });
 }
 
-fetch("./recipes.json")
+fetch("./recipes.json?v=2")
   .then((response) => {
     if (!response.ok) throw new Error(`Chargement des recettes impossible (${response.status}).`);
     return response.json();
