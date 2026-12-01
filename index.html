@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#172d2a">
-    <meta name="description" content="Un livre de 28 recettes de cocktails, boissons et soupes, consultable sur ordinateur ou téléphone.">
-    <title>Le carnet des cocktails</title>
+    <meta name="description" content="Le livre de recettes de Samantha L. : cocktails, desserts, pains, plats et soupes à parcourir sur ordinateur ou téléphone.">
+    <title>Le livre de recettes de Samantha L.</title>
     <link rel="stylesheet" href="./styles.css">
     <script src="./app.js" defer></script>
   </head>
@@ -14,8 +14,8 @@
     <header class="site-header">
       <div class="header-inner">
         <p class="eyebrow">Le livre de recettes</p>
-        <h1>Le carnet des cocktails</h1>
-        <p class="intro">Retrouvez les recettes, leurs ingrédients et les étapes de préparation dans un format lisible sur le web.</p>
+        <h1>Le livre de recettes de Samantha L.</h1>
+        <p class="intro">Parcourez les recettes et leurs images, puis recherchez un plat ou un ingrédient dans tous les livres.</p>
         <div class="search-panel">
           <label for="recipe-search">Rechercher une recette ou un ingrédient</label>
           <div class="search-row">
@@ -23,6 +23,18 @@
             <button id="clear-search" type="button">Effacer</button>
           </div>
           <p id="results-count" class="results-count" role="status" aria-live="polite">Chargement des recettes…</p>
+          <div class="filter-panel">
+            <p id="category-filter-label" class="filter-label">Parcourir par catégorie</p>
+            <div class="category-filters" role="group" aria-labelledby="category-filter-label">
+              <button class="filter-button" type="button" data-category="all" data-label="Toutes" aria-pressed="true"><span class="filter-name">Toutes</span><span class="category-count" aria-hidden="true"></span></button>
+              <button class="filter-button" type="button" data-category="Cocktails" data-label="Cocktails" aria-pressed="false"><span class="filter-name">Cocktails</span><span class="category-count" aria-hidden="true"></span></button>
+              <button class="filter-button" type="button" data-category="Dessert" data-label="Dessert" aria-pressed="false"><span class="filter-name">Dessert</span><span class="category-count" aria-hidden="true"></span></button>
+              <button class="filter-button" type="button" data-category="Pains" data-label="Pains" aria-pressed="false"><span class="filter-name">Pains</span><span class="category-count" aria-hidden="true"></span></button>
+              <button class="filter-button" type="button" data-category="Plat" data-label="Plat" aria-pressed="false"><span class="filter-name">Plat</span><span class="category-count" aria-hidden="true"></span></button>
+              <button class="filter-button" type="button" data-category="Plat2" data-label="Plat2" aria-pressed="false"><span class="filter-name">Plat2</span><span class="category-count" aria-hidden="true"></span></button>
+              <button class="filter-button" type="button" data-category="Soupes" data-label="Soupes" aria-pressed="false"><span class="filter-name">Soupes</span><span class="category-count" aria-hidden="true"></span></button>
+            </div>
+          </div>
         </div>
       </div>
     </header>
@@ -34,8 +46,8 @@
     </main>
 
     <footer class="site-footer">
-      <p>Textes et illustrations attribués à Samantha, source « Recettes Coktail faciles » (2012).</p>
-      <p>Licence indiquée dans le fichier source : <a href="https://creativecommons.org/licenses/by-nc-sa/2.0/">Creative Commons BY-NC-SA 2.0</a>.</p>
+      <p>Textes et illustrations attribués à Samantha dans les sources des livres.</p>
+      <p>Licence indiquée dans les fichiers source : <a href="https://creativecommons.org/licenses/by-nc-sa/2.0/">Creative Commons BY-NC-SA 2.0</a>.</p>
     </footer>
   </body>
 </html>

@@ -1,8 +1,8 @@
-# Le carnet des cocktails
+# Le livre de recettes de Samantha L.
 
-Site statique en français, optimisé pour ordinateur et mobile. Il présente les
-28 recettes extraites du livre de recettes fourni, avec recherche, ingrédients,
-préparation et images.
+Site statique en français, optimisé pour ordinateur et mobile. Il regroupe les
+recettes des catégories Cocktails, Dessert, Pains, Plat, Plat2 et Soupes, avec
+recherche, navigation par catégorie et images.
 
 ## Prévisualisation locale
 
@@ -12,6 +12,6 @@ directe du fichier HTML (`file://`) ne permet pas toujours ce chargement.
 
 ## Attribution
 
-Les textes et illustrations sont attribués à Samantha dans le fichier source
-« Recettes Coktail faciles » (2012). Celui-ci indique la licence
+Les textes et illustrations sont attribués à Samantha dans les fichiers source.
+Les livres indiquent la licence
 [Creative Commons BY-NC-SA 2.0](https://creativecommons.org/licenses/by-nc-sa/2.0/).

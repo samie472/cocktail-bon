@@ -3,8 +3,10 @@ const searchInput = document.querySelector("#recipe-search");
 const clearButton = document.querySelector("#clear-search");
 const resultsCount = document.querySelector("#results-count");
 const emptyState = document.querySelector("#empty-state");
+const categoryButtons = [...document.querySelectorAll(".filter-button")];
 
 let recipes = [];
+let selectedCategory = "all";
 
 function normalize(value) {
   return value
@@ -33,38 +35,58 @@ function createRecipeCard(recipe) {
 
   const body = document.createElement("div");
   body.className = "recipe-body";
+  body.append(createTextElement("p", "category-badge", recipe.category));
   body.append(createTextElement("h2", "", recipe.title));
-  body.append(createTextElement("p", "servings", recipe.servings));
+  if (recipe.servings) {
+    body.append(createTextElement("p", "servings", recipe.servings));
+  }
 
   const details = document.createElement("details");
   const summary = document.createElement("summary");
-  summary.textContent = "Ingrédients et préparation";
+  summary.textContent = recipe.content ? "Lire la recette" : "Ingrédients et préparation";
   details.append(summary);
 
   const content = document.createElement("div");
   content.className = "recipe-details";
-  content.append(createTextElement("h3", "", "Ingrédients"));
 
-  const ingredients = document.createElement("ul");
-  for (const ingredient of recipe.ingredients) {
-    ingredients.append(createTextElement("li", "", ingredient));
-  }
-  content.append(ingredients);
-  content.append(createTextElement("h3", "", "Préparation"));
-
-  const preparation = document.createElement("ol");
-  for (const step of recipe.preparation) {
-    preparation.append(createTextElement("li", "", step));
-  }
-  content.append(preparation);
-
-  if (recipe.notes && recipe.notes.length > 0) {
-    content.append(createTextElement("h3", "", "À propos"));
-    const notes = document.createElement("ul");
-    for (const note of recipe.notes) {
-      notes.append(createTextElement("li", "", note));
+  if (recipe.content) {
+    for (const line of recipe.content) {
+      const heading = normalize(line);
+      if (
+        heading.startsWith("ingredients") ||
+        heading.startsWith("preparation") ||
+        heading.startsWith("realisation") ||
+        heading.startsWith("la realisation") ||
+        heading.startsWith("pour finir")
+      ) {
+        content.append(createTextElement("h3", "", line));
+      } else {
+        content.append(createTextElement("p", "source-line", line));
+      }
     }
-    content.append(notes);
+  } else {
+    content.append(createTextElement("h3", "", "Ingrédients"));
+    const ingredients = document.createElement("ul");
+    for (const ingredient of recipe.ingredients) {
+      ingredients.append(createTextElement("li", "", ingredient));
+    }
+    content.append(ingredients);
+    content.append(createTextElement("h3", "", "Préparation"));
+
+    const preparation = document.createElement("ol");
+    for (const step of recipe.preparation) {
+      preparation.append(createTextElement("li", "", step));
+    }
+    content.append(preparation);
+
+    if (recipe.notes && recipe.notes.length > 0) {
+      content.append(createTextElement("h3", "", "À propos"));
+      const notes = document.createElement("ul");
+      for (const note of recipe.notes) {
+        notes.append(createTextElement("li", "", note));
+      }
+      content.append(notes);
+    }
   }
 
   details.append(content);
@@ -77,12 +99,15 @@ function createRecipeCard(recipe) {
 function renderRecipes() {
   const query = normalize(searchInput.value.trim());
   const filtered = recipes.filter((recipe) => {
+    if (selectedCategory !== "all" && recipe.category !== selectedCategory) return false;
     const searchable = normalize([
       recipe.title,
+      recipe.category,
       recipe.servings,
-      ...recipe.ingredients,
-      ...recipe.preparation,
+      ...(recipe.ingredients || []),
+      ...(recipe.preparation || []),
       ...(recipe.notes || []),
+      ...(recipe.content || []),
     ].join(" "));
     return searchable.includes(query);
   });
@@ -100,12 +125,33 @@ function renderRecipes() {
   emptyState.hidden = count !== 0;
 }
 
+function updateCategoryCounts() {
+  for (const button of categoryButtons) {
+    const category = button.dataset.category;
+    const count = category === "all"
+      ? recipes.length
+      : recipes.filter((recipe) => recipe.category === category).length;
+    button.querySelector(".category-count").textContent = count;
+    button.setAttribute("aria-label", `${button.dataset.label}, ${count} recettes`);
+  }
+}
+
 searchInput.addEventListener("input", renderRecipes);
 clearButton.addEventListener("click", () => {
   searchInput.value = "";
   searchInput.focus();
   renderRecipes();
 });
+
+for (const button of categoryButtons) {
+  button.addEventListener("click", () => {
+    selectedCategory = button.dataset.category;
+    for (const candidate of categoryButtons) {
+      candidate.setAttribute("aria-pressed", String(candidate === button));
+    }
+    renderRecipes();
+  });
+}
 
 fetch("./recipes.json")
   .then((response) => {
@@ -115,6 +161,7 @@ fetch("./recipes.json")
   .then((data) => {
     if (!Array.isArray(data) || data.length === 0) throw new Error("Aucune recette disponible.");
     recipes = data;
+    updateCategoryCounts();
     renderRecipes();
   })
   .catch((error) => {
