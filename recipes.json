@@ -1,0 +1,550 @@
+[
+  {
+    "title": "Fucking Good Cocktail",
+    "image": "images/fucking-good-cocktail.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "2 cl de gin",
+      "2 cl de chambord",
+      "3 cl de purée de bananes",
+      "4 cl de jus de mangues",
+      "2 cl de lime cordial"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Fucking Good Cocktail\" directement dans le verre.",
+      "Verser les ingrédients dans le verre contenant des glaçons (sauf le chambord). Compléter avec le jus de mangue jusqu'à deux doigts du bord et terminer par verser le chambord doucement qui tombera au fond du verre, en laissant apparaître un dégradé.",
+      "Servir dans un verre de type \"tumbler\".",
+      "Décor: Une cerise et un brin de menthe.",
+      "Boutique pour vos ingrédients et outils."
+    ],
+    "notes": [
+      "Cocktail mis au point par Jack, un barman de la Nouvelle Orléans. Il le présentait comme son cocktail création et demandait aux différents clients de lui aider à trouver un nom. Divers noms lui étaient proposés régulièrement mais aucun ne lui plaisait. Il décide alors de l'appeler par la phrase la plus prononcés par les gens après avoir gouté son cocktail."
+    ]
+  },
+  {
+    "title": "Bloody Bitch",
+    "image": "images/bloody-bitch.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "2 cl de sirop d'orange sanguine",
+      "1 de sirop d'épices (spicy)",
+      "2 cl de chambord",
+      "4 cl de jus de cranberry (canneberges)",
+      "1 cl de sirop de gingembre",
+      "eau gazeuse (perrier, salvetat)"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Bloody Bitch\" directement dans le verre.",
+      "Verser les ingrédients directement dans le verre contenant des glaçons et compléter avec l'eau gazeuse. Mélanger avant de servir.",
+      "Servir dans un verre de type \"tumbler\".",
+      "Décor: Une rondelle d'orange sanguine.",
+      "Recette aphrodisiaque puissante.",
+      "Boutique pour vos ingrédients et outils."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Old Hickory Cocktail",
+    "image": "images/old-hickory-cocktail.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "4 cl de vermouth rouge (martini, cinzano)",
+      "4 cl de vermouth dry (martini, noilly prat)",
+      "2 traits de angostura bitters",
+      "1 trait d' orange bitters"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Old Hickory Cocktail\" directement dans le verre.",
+      "Verser les ingrédients directement dans le verre sur des glaçons. Remuez, c'est prêt.",
+      "Servir dans un verre de type \"old fashioned\".",
+      "Décor: Un zeste de citron.",
+      "Boutique pour vos ingrédients et outils."
+    ],
+    "notes": [
+      "Ce cocktail à été mis au point à la Nouvelle Orléans (USA) en l'honneur d'Andrew Jackson, septième président des Etats-Unis.",
+      "Il était si dur et rigide qu'il était surnommé «Old Hickory» (hickory est une sorte de noyer très robuste). Mais ce cocktail est loin d'être dur, il est plutôt léger et complexe."
+    ]
+  },
+  {
+    "title": "Saint Smoothie",
+    "image": "images/saint-smoothie.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "5 cl de purée de pêche",
+      "1 cl de sirop de curaçao bleu",
+      "4 cl de lait",
+      "1 cl de sirop de miel"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Saint Smoothie\" au shaker .",
+      "Frapper les ingrédients au shaker avec des glaçons et verser le tout dans le verre.",
+      "Servir dans un verre de type \"tumbler\".",
+      "Décor: Un brin de menthe."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Retail Therapy",
+    "image": "images/retail-therapy.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "3 cl de vodka",
+      "1 cl de triple sec (cointreau, grand marnier)",
+      "3 cl de jus de fraises",
+      "1 cl de sirop de basilic",
+      "2 cl de jus de citrons"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Retail Therapy\" au shaker .",
+      "Frapper les ingrédients au shaker avec des glaçons et verser dans le verre en filtrant la glace.",
+      "Servir dans un verre de type \"verre à martini\".",
+      "Décor: Une demi-fraise sur le bord du verre.",
+      "Le cocktail favori de Victoria Beckham"
+    ],
+    "notes": []
+  },
+  {
+    "title": "Mojito",
+    "image": "images/mojito.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "6 cl de rhum cubain (havana club, bacardi)",
+      "3 cl de jus de citrons verts",
+      "7 feuilles de menthe",
+      "eau gazeuse (perrier, salvetat)",
+      "2 cuillères à café de sucre"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Mojito\" directement dans le verre.",
+      "Placer les feuilles de menthe dans le verre, ajoutez le sucre et le jus de citrons. Piler consciencieusement afin d'exprimer l'essence de la menthe sans la broyer. Ajouter le rhum, 4 glaçons et mélangez. Remplir la moitié restante du verre d'eau gazeuse. Mélanger doucement avec une paille. Voila, le Mojito est prêt.",
+      "Servir dans un verre de type \"tumbler\".",
+      "Décor: Décorer de feuilles de menthe fraîches et d'une tranche de citron.",
+      "Bien que la recette originale ne contienne pas d'angostura, vous pouvez y ajouter quelques gouttes afin de le rendre un peu plus sec."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Piña Colada",
+    "image": "images/pina-colada.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "4 cl de rhum blanc",
+      "2 cl de rhum ambré",
+      "12 cl de jus d'ananas",
+      "4 cl de lait de coco"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Piña Colada\" au mixer.",
+      "Dans un blender (mixer), versez tous les ingrédients, y compris les glaçons et mixez le tout. C'est prêt ! Versez dans le verre et dégustez.",
+      "Servir dans un verre de type \"verre à vin\".",
+      "Décor: Décorer avec un morceau d'ananas et une cerise confite.",
+      "Vous pouvez ajouter une touche d'onctuosité en ajoutant une cuillère à soupe de crème fraîche dans le mixer."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Margarita",
+    "image": "images/margarita.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "5 cl de tequila",
+      "3 cl de triple sec (cointreau, grand marnier)",
+      "2 cl de jus de citrons verts"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Margarita\" au shaker .",
+      "Frapper les ingrédients au shaker avec des glaçons puis verser dans le verre givré au citron et au sel fin...",
+      "Pour givrer facilement le verre, passer le citron sur le bord du verre et tremper les bords dans le sel.",
+      "Servir dans un verre de type \"verre à margarita\".",
+      "Décor: Décorer d'une tranche de citron vert..."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Sex on the beach",
+    "image": "images/sex-on-the-beach.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "3 cl de vodka",
+      "2 cl de sirop de melon",
+      "2 cl de chambord",
+      "5 cl de jus d'ananas",
+      "6 cl de jus de cranberry (canneberges)"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Sex on the beach\" dans un verre à mélange.",
+      "Verser les alcools sur des glaçons, mélanger et compléter avec les jus de fruits",
+      "Servir dans un verre de type \"verre tulipe\".",
+      "Décor: Un morceau d'ananas et une cerise confite.",
+      "Le cocktail souvent imité, jamais égalé. La mûroise peut aisément être remplacée par du Chambord"
+    ],
+    "notes": []
+  },
+  {
+    "title": "Soupe de Champagne",
+    "image": "images/soupe-de-champagne.jpg",
+    "servings": "Pour 6 personnes",
+    "ingredients": [
+      "1 louche de triple sec (cointreau, grand marnier)",
+      "1 bouteille de champagne",
+      "1 louche de jus de citrons verts",
+      "1 louche de sirop de sucre de canne"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Soupe de Champagne\" dans un verre à mélange.",
+      "Préparation au dernier moment.",
+      "L'ensemble des ingrédients doit être stocké au frais.",
+      "Mélanger doucement les ingrédients dans une grande coupe à punch ou dans un saladier. Servez à la louche.",
+      "Servir dans un verre de type \"flûte\"."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Caipirinha",
+    "image": "images/caipirinha.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "6 cl de cachaça Cachaças",
+      "1 citrons verts",
+      "1 cuillère à soupe de sucre"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Caipirinha\" directement dans le verre.",
+      "Lavez le citron vert et coupez les deux extrémités. Coupez le citron en 8 ou 9 morceaux et retirez la partie blanche centrale responsable de l'amertume. Placez les morceaux dans le verre et versez une bonne cuillère à soupe de sucre. Ecrasez fermement le tout dans le verre avec le sucre en poudre jusqu'à l'extraction la plus complète possible du jus. Recouvrir le mélange citron-sucre d'une bonne couche de glace pilée, concassée ou de glaçons simples (ras bord), puis faire le niveau à la cachaça jusqu'à un doigt du bord.",
+      "Ne pas rajouter de sucre après l'adjonction de la glace (le nouveau sucre ne se dissout plus). Mélanger legèrement avec un mélangeur et servir avec une ou deux petites pailles (au cas où l'une soit bouchée par la glace ou la pulpe du citron).",
+      "Servir dans un verre de type \"old fashioned\"."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Cosmopolitan",
+    "image": "images/cosmopolitan.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "4 cl de vodka",
+      "2 cl de triple sec (cointreau, grand marnier)",
+      "2 cl de jus de cranberry (canneberges)",
+      "1 cl de jus de citrons verts"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Cosmopolitan\" au shaker .",
+      "Frapper les ingrédients avec des glaçons et verser dans le verre en filtrant.",
+      "Servir dans un verre de type \"verre à martini\".",
+      "Décor: Eventuellement une rondelle de citron sur le bord du verre.",
+      "Pour un cosmopolitan plus caractériel, remplacer le jus de cranberry par 1 cl de sirop de cranberry."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Blue Lagoon",
+    "image": "images/blue-lagoon.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "4 cl de vodka",
+      "3 cl de curaçao bleu",
+      "2 cl de jus de citrons"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Blue Lagoon\" au shaker .",
+      "Pressez le jus d'un demi-citron, ajoutez dans le shaker avec les autres ingrédients et des glaçons. Frappez puis versez dans le verre en filtrant.",
+      "Afin qu'il soit plus frais et léger, remplissez auparavant le verre de glace pilée.",
+      "Servir dans un verre de type \"verre à martini\".",
+      "Décor: Un long zeste de citron vert."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Tequila Sunrise",
+    "image": "images/tequila-sunrise.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "6 cl de tequila",
+      "12 cl de jus d'oranges",
+      "2 cl de sirop de grenadine"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Tequila Sunrise\" directement dans le verre.",
+      "Verser la tequila sur des glaçons dans le verre. Compléter avec le jus d'orange et remuer. Versez doucement le sirop de grenadine dans le verre pour que celui-ci tombe au fond. Donnez alors un petit coup de cuillère pour affiner le dégradé si nécessaire.",
+      "Servir dans un verre de type \"tumbler\".",
+      "Décor: Une rondelle d'orange."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Punch",
+    "image": "images/punch.jpg",
+    "servings": "Pour 10 personnes",
+    "ingredients": [
+      "100 cl de rhum blanc",
+      "50 cl de sirop de sucre de canne",
+      "100 cl de jus d'oranges",
+      "100 cl de jus d'ananas",
+      "100 cl de jus de pamplemousses",
+      "cannelle",
+      "thé"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Punch\" directement en bouteilles.",
+      "Faire infuser 3 sachets de thé et un bâton de cannelle dans un verre d'eau bouillante.",
+      "Si vous n'avez pas de bâtons de cannelle, utilisez du sirop de cannelle ou saupoudrez de cannelle en poudre.",
+      "Mélanger le tout dans une grande bouteille à eau de 5 l, très pratique pour mettre au réfrigérateur, ou dans un saladier avec une louche pour un service plus simple en communauté. A servir frais.",
+      "Utiliser de préférence du thé d'Inde non aromatisé ou de Ceylan."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Bloody Mary",
+    "image": "images/bloody-mary.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "4 cl de vodka",
+      "12 cl de jus de tomates",
+      "0.5 cl de jus de citrons",
+      "0.5 cl de sauce worcestershire",
+      "2 gouttes de tabasco",
+      "sel de céleri",
+      "sel",
+      "poivre"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Bloody Mary\" dans un verre à mélange.",
+      "Agiter les ingrédients dans un verre à mélange avec des glaçons (pour refroidir sans trop diluer). Verser dans le verre, puis ajouter à convenance sel de céleri, sel et poivre. Décorer avec une tige de céleri et optionellement, une rondelle de citron.",
+      "Servir.",
+      "Servir dans un verre de type \"tumbler\".",
+      "Décor: Décorer d'une branche de celeri.",
+      "Il est extrêmement difficile de trouver un Bloody Mary convenablement préparé, mais le jour où l'on en boit un \"vrai\", généralement on l'adopte... nous garantissons que la recette présentée ici est l'originale!"
+    ],
+    "notes": []
+  },
+  {
+    "title": "Cuba libre",
+    "image": "images/cuba-libre.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "6 cl de rhum cubain (havana club, bacardi)",
+      "4 cl de jus de citrons verts",
+      "15 cl de cola (coca cola, pepsi)"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Cuba libre\" directement dans le verre.",
+      "Verser citron et rhum sur des glaçons. Compléter avec le coca cola. Remuer lentement.",
+      "Servir dans un verre de type \"tumbler\".",
+      "Décor: Décorer avec une tranche de citron vert",
+      "Très en vogue. Simple et prestigieux."
+    ],
+    "notes": []
+  },
+  {
+    "title": "B-52",
+    "image": "images/b-52.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "3 cl de triple sec (cointreau, grand marnier)",
+      "3 cl de crème de whisky (baileys)",
+      "3 cl de liqueur de café (kahlua, marie brizard)"
+    ],
+    "preparation": [
+      "Réalisez la recette \"B-52\" directement dans le verre.",
+      "Verser doucement à l'aide du dos d'une cuillère les ingrédients en commençant par la liqueur de café, suivie de la crème de whisky (bailey's) et enfin la liqueur d'orange (grand marnier de préférence), afin de les superposer par 3 couches distinctes ! Faire en sorte que le cointreau soit à ras du bord afin de le faire flamber librement. Laissez flamber 1 minute, plantez votre paille et aspirez tout le contenu d'un trait.",
+      "Servir dans un verre de type \"shooter\"."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Daiquiri",
+    "image": "images/daiquiri.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "4 cl de rhum cubain (havana club, bacardi)",
+      "2 cl de jus de citrons verts",
+      "1 cl de sirop de sucre de canne"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Daiquiri\" au shaker .",
+      "Frapper avec des glaçons et passer dans le verre.",
+      "Servir dans un verre de type \"verre à martini\".",
+      "Décor: Décorer d'une tranche de citron vert sur le bord du verre et d'un morceau de citron vert dans le verre.",
+      "Le secret pour le réussir consiste à \"shaker\" vigoureusement, afin que la glace contenue dans le shaker refroidisse parfaitement la préparation, sans pour autant qu’elle ne commence à fondre. C’est tout un art."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Americano",
+    "image": "images/americano.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "2 cl de vermouth rouge (martini, cinzano)",
+      "4 cl de campari",
+      "eau gazeuse (perrier, salvetat)"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Americano\" directement dans le verre.",
+      "Verser les alcools sur les glaçons, allonger à l'eau gazeuse, remuer et servir.",
+      "Servir dans un verre de type \"old fashioned\".",
+      "Décor: Décorer d'une demi tranche et d'un zeste d'orange.",
+      "Certains aiment ajouter deux gouttes d'angostura, d'autres préfèrent le boire sans eau gazeuse et en ajoutant du gin (devenant ainsi un \"Negroni\") ou du vermouth dry, mais la recette originale est celle-ci."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Sangria",
+    "image": "images/sangria.jpg",
+    "servings": "Pour 4 personnes",
+    "ingredients": [
+      "8 fraises",
+      "1 citrons",
+      "2 cuillères à soupe de sucre",
+      "40 cl de vin rouge Vins rouges",
+      "1 oranges",
+      "1 pincée de cannelle"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Sangria\" dans un grand récipient.",
+      "La veille, faites chauffer le vin rouge avec le jus de l'orange, le sucre et la cannelle. Versez l’ensemble sur les morceaux de citron et de fraises coupés. Placez un brin de menthe et laissez mariner une nuit au frais.",
+      "Servir à la louche."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Aphrodisiaque",
+    "image": "images/aphrodisiaque.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "2 cl de triple sec (cointreau, grand marnier)",
+      "2 cl de gin",
+      "jus d'un demi citrons",
+      "eau gazeuse (perrier, salvetat)"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Aphrodisiaque\" au shaker .",
+      "Verser dans le shaker les ingrédients avec des glaçons. Verser en retenant les glaçons dans le verre givré au sucre et complétez avec l'eau gazeuse.",
+      "Servir dans un verre de type \"verre à martini\".",
+      "Décor: Garnir d'un zeste de citron et deux cerises confites dans le verre.",
+      "Comme son nom l'indique, c'est un excellent aphrodisiaque. Il s'appelle aussi \"Kiss Gin\"."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Zombie",
+    "image": "images/zombie.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "3 cl de rhum ambré",
+      "3 cl de rhum blanc",
+      "1.5 cl de liqueur d'abricots (abricot brandy)",
+      "2 cl de jus de citrons verts",
+      "0.5 cl de sirop de grenadine",
+      "6 cl de jus d'ananas",
+      "1.5 cl de sirop de sucre de canne"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Zombie\" directement dans le verre.",
+      "Frappez les ingrédients au shaker avec des glaçons et versez dans le verre.",
+      "Servir dans un verre de type \"tumbler\".",
+      "Décor: Décorer avec un morceau d'ananas et une pincée de sucre au-dessus.",
+      "Le nom de cette boisson vient du mot Congolais pour \"fétiche\"."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Gin Fizz",
+    "image": "images/gin-fizz.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "6 cl de gin",
+      "4 cl de jus de citrons",
+      "2 cl de sirop de sucre de canne",
+      "12 cl de eau gazeuse (perrier, salvetat)"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Gin Fizz\" au shaker .",
+      "Frapper le gin, le jus de citron et le sucre avec des glaçons, verser dans le verre tout le contenu du shaker et allonger d'eau gazeuse bien fraîche.",
+      "Servir dans un verre de type \"tumbler\".",
+      "Décor: Une tranche de citron vert sur le bord du verre.",
+      "Contrairement au Tom Collins, le Gin Fizz se sert sans glace."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Soupe Angevine",
+    "image": "images/soupe-angevine.jpg",
+    "servings": "Pour 8 personnes",
+    "ingredients": [
+      "75 cl de crémant",
+      "10 cl de jus de citrons",
+      "10 cl de sirop de sucre de canne",
+      "10 cl de triple sec (cointreau, grand marnier)"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Soupe Angevine\" dans un grand récipient.",
+      "Préparation au dernier moment. L'ensemble des ingrédients doit être stocké au frais. Mélanger doucement les ingrédients dans une grande coupe à punch ou dans un saladier. Servez à la louche.",
+      "Servir dans un verre de type \"flûte\".",
+      "Décor: Aucune décoration",
+      "Utilisez de préférence du cointreau. Une recette sympathique nous provenant du pays de Loire. Les dosages sont ici en cl, mais traditionnellement on compte en louches : une louche de chaque ingrédient pour une bouteille de crémant."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Irish Coffee",
+    "image": "images/irish-coffee.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "2 morceaux de sucre",
+      "crème fraîche",
+      "4 cl de café",
+      "3 cl de whisky (bourbon, whiskey)"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Irish Coffee\" directement dans le verre.",
+      "Faites réchauffer le whisky avec le sucre (à feux doux afin de ne pas faire bouillir le whisky) dans une casserole, remuez jusqu'à dissolution complète du sucre. Préparez un café noir et versez-le sur le whisky chaud et sucré, remuez legèrement. Versez le tout dans le verre rincé au préalable à l'eau chaude et nappez la surface de crème fraîche legèrement battue, c'est prêt ! Dégustez sans attendre. Pour mieux réussir votre crème, placez-la au congélateur 20 minutes avant de la fouetter énergiquement.",
+      "Malgré certaines rumeurs des temps modernes, un Irish Coffee n'est pas censé avoir les trois étages distincts. D'autres variantes peuvent être réalisées avec de la crème chantilly à la place de la crême fraîche, du sucre de canne liquide en remplacement du sucre en poudre ou encore remplacer le traditionnel whiskey par du whisky ou du bourbon, mais la recette originale est celle expliquée ci dessus.",
+      "Servir dans un verre de type \"chope\".",
+      "Décor: Ajouter éventuellement du chocolat rapé sur la crème."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Long island Iced Tea",
+    "image": "images/long-island-iced-tea.jpg",
+    "servings": "Pour 1 personne",
+    "ingredients": [
+      "1.5 cl de vodka",
+      "1.5 cl de gin",
+      "1.5 cl de rhum blanc",
+      "1.5 cl de triple sec (cointreau, grand marnier)",
+      "1.5 cl de tequila",
+      "1 cl de jus de citrons",
+      "3 cl de cola (coca cola, pepsi)"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Long island Iced Tea\" au shaker .",
+      "Frapper tous les ingrédients sauf le cola au shaker avec quelques glaçons, et verser (en retenant les glaçons) dans le verre contenant des glaçons. Complétez avec le cola.",
+      "Servir dans un verre de type \"tumbler\".",
+      "Décor: Décorer avec une tranche de citron.",
+      "Cocktail très alcoolisé."
+    ],
+    "notes": []
+  },
+  {
+    "title": "Punch exotique",
+    "image": "images/punch-exotique.jpg",
+    "servings": "Pour 20 personnes",
+    "ingredients": [
+      "4 litres de jus d'oranges",
+      "1 verre de sirop de sucre de canne",
+      "100 cl de rhum blanc",
+      "100 cl de jus de pamplemousses",
+      "100 cl de jus de fruits exotiques",
+      "2 gousses de vanille",
+      "40 cl de rhum ambré"
+    ],
+    "preparation": [
+      "Réalisez la recette \"Punch exotique\" dans un grand récipient.",
+      "On préfèrera utiliser un rhum blanc classique. Le mélange se prépare entre 4 heures à 2 jours avant d'être consommé.",
+      "Fendez les deux gousses de vanille, mettez-les avec tous les autres ingrédients dans un grand récipient et laisser reposer (macération). Le jour de la consommation, ajuster le goût avec un complément de sucre de canne si trop acide ou de jus d'orange ou de pamplemousse si trop sucré. Laissez à disposition sirop de citron et sirop de sucre de canne selon les goûts et n'ajoutez pas de glace, ça tue le punch! Servez à la louche et n'oubliez pas de trinquer.",
+      "Servir dans un verre de type \"tumbler\".",
+      "Décor: Eventuellement, des tranches d'orange à placer sur le bord du verre."
+    ],
+    "notes": []
+  }
+]
